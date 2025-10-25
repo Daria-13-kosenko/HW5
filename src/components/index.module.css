@@ -1,0 +1,68 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Rubic";
+}
+.box {
+  background-color: black;
+  padding: 55px 35px;
+  height: auto;
+}
+.text h1 {
+  color: #1ed760;
+  font-size: 64px;
+  font-style: bold;
+  width: 1000px;
+}
+.text p {
+  color: #1ed760;
+  font-size: 32px;
+  margin: 32px;
+  text-align: center;
+}
+.text {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  margin-top: -100px;
+  margin-left: 100px;
+}
+.logo {
+  border: 2px solid #1ed760;
+  width: 446px;
+  height: 175px;
+  padding: 36px 57px;
+  border-radius: 65px;
+}
+
+.btn {
+  border-radius: 999px;
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.active {
+  transform: translateY(-2px);
+  background: rgba(13, 13, 215, 0.852);
+  box-shadow: rgba(10, 101, 211, 0.566);
+  background-color: blue;
+}
+
+.iconWrap {
+  border-radius: 50%;
+  background: #000000;
+  display: grid;
+  place-items: center;
+  transition: background-color 0.2s ease, filter 0.2s ease;
+}
+
+.active .iconWrap {
+  filter: invert(1) saturate(0) brightness(0.2);
+}
